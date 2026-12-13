@@ -1,0 +1,12 @@
+packages:
+  - 'apps/*'
+
+allowBuilds:
+  '@prisma/engines': false
+  '@prisma/engines@7.10.1': true
+  '@scarf/scarf': false
+  esbuild: true
+  prisma: false
+  prisma@7.10.1: true
+  vue-demi: true
+engineStrict: true
