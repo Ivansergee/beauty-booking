@@ -23,6 +23,7 @@ jobs:
       - run: pnpm --filter api db:generate
       - run: pnpm --filter api format:check
       - run: pnpm -r run lint
+      - run: pnpm --filter api test
       - run: pnpm --filter customer --filter specialist run typecheck
       - run: pnpm -r run build
       - name: Verify OpenAPI contract

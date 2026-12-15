@@ -19,7 +19,9 @@
     "db:generate": "prisma generate --config prisma7.config.ts",
     "db:validate": "prisma validate --config prisma7.config.ts",
     "db:migrate:dev": "prisma migrate dev --config prisma7.config.ts",
-    "db:migrate:deploy": "prisma migrate deploy --config prisma7.config.ts"
+    "db:migrate:deploy": "prisma migrate deploy --config prisma7.config.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@nestjs/common": "^12.6.3",
@@ -36,6 +38,7 @@
   "devDependencies": {
     "@nestjs/cli": "^12.0.0",
     "@nestjs/schematics": "^12.0.0",
+    "@nestjs/testing": "^12.6.3",
     "@types/node": "^26.0.0",
     "@types/pg": "^8.23.1",
     "oxlint": "^1.58.0",
@@ -43,6 +46,7 @@
     "prettier": "^3.4.2",
     "prisma": "7.10.1",
     "source-map-support": "^0.5.21",
-    "typescript": "^6.0.2"
+    "typescript": "^6.0.2",
+    "vitest": "^5.1.2"
   }
 }
